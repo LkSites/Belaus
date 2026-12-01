@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BELAUS Móveis e Decorações | Design, Conforto & Sofisticação</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra Superior -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <span>Entregamos na região • Parcelamento facilitado e condições especiais à vista</span>
+            <span><i class="fab fa-whatsapp"></i> Atendimento: (55) 99999-9999</span>
+        </div>
+    </div>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link">
+                <img src="belaus.jpg" alt="Logo BELAUS Móveis e Decorações" class="logo-img">
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Início</a>
+                <a href="#colecoes">Ambientes</a>
+                <a href="#loja">Loja Online</a>
+                <a href="#consultoria">Consultoria</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#consultoria" class="btn-header-outline">Orçamento</a>
+                <button class="cart-btn" id="openCartBtn" aria-label="Abrir Carrinho">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="eyebrow">BELAUS • MÓVEIS E DECORAÇÕES</span>
+                <h1>Design contemporâneo para transformar cada canto da sua <span>casa</span></h1>
+                <p>Na <strong>BELAUS Móveis e Decorações</strong>, unimos estética minimalista, materiais selecionados e conforto funcional para criar ambientes acolhedores com a sua personalidade.</p>
+                <div class="hero-buttons">
+                    <a href="#loja" class="btn btn-dark">Explorar Catálogo <i class="fas fa-arrow-right"></i></a>
+                    <a href="#consultoria" class="btn btn-outline">Falar com Consultor</a>
+                </div>
+                <div class="hero-metrics">
+                    <div>
+                        <strong>Curadoria Exclusiva</strong>
+                        <span>Móveis e peças decorativas</span>
+                    </div>
+                    <span class="divider"></span>
+                    <div>
+                        <strong>Entrega & Montagem</strong>
+                        <span>Cuidado do pedido à instalação</span>
+                    </div>
+                    <span class="divider"></span>
+                    <div>
+                        <strong>Atendimento Direto</strong>
+                        <span>Compra rápida via WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="hero-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Sala de estar moderna decorada pela BELAUS">
+                </div>
+                <div class="hero-caption-card">
+                    <span class="tag-mini">NOVA COLEÇÃO</span>
+                    <strong>Linhas Limpas & Madeira Natural</strong>
+                    <p>Peças versáteis para sala, jantar e quarto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ambientes / Coleções -->
+    <section id="colecoes" class="collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">INSPIRAÇÃO POR AMBIENTE</span>
+                <h2>Soluções completas para o seu lar</h2>
+                <p>Navegue pelos estilos e filtre os móveis ideais para cada espaço</p>
+            </div>
+
+            <div class="collections-grid">
+                <article class="collection-card" onclick="irParaCategoria('sala')">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80" alt="Sala de Estar">
+                    <div class="collection-overlay">
+                        <span>01</span>
+                        <h3>Sala de Estar</h3>
+                        <p>Sofás, poltronas, racks e mesas de centro</p>
+                    </div>
+                </article>
+
+                <article class="collection-card" onclick="irParaCategoria('jantar')">
+                    <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=700&q=80" alt="Sala de Jantar">
+                    <div class="collection-overlay">
+                        <span>02</span>
+                        <h3>Sala de Jantar</h3>
+                        <p>Mesas em madeira, cadeiras estofadas e aparadores</p>
+                    </div>
+                </article>
+
+                <article class="collection-card" onclick="irParaCategoria('decoracao')">
+                    <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=80" alt="Decoração e Iluminação">
+                    <div class="collection-overlay">
+                        <span>03</span>
+                        <h3>Decoração & Detalhes</h3>
+                        <p>Espelhos orgânicos, luminárias, vasos e quadros</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loja Online -->
+    <section id="loja" class="shop">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">CATÁLOGO ONLINE</span>
+                <h2>Móveis e Decorações BELAUS</h2>
+                <p>Adicione as peças à sua sacola e envie o pedido diretamente para nossa equipe no WhatsApp</p>
+            </div>
+
+            <div class="shop-controls">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="todos">Todos</button>
+                    <button class="filter-btn" data-category="sala">Sala de Estar</button>
+                    <button class="filter-btn" data-category="jantar">Sala de Jantar</button>
+                    <button class="filter-btn" data-category="quarto">Quarto & Home Office</button>
+                    <button class="filter-btn" data-category="decoracao">Decoração</button>
+                </div>
+
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Buscar móvel ou peça...">
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Consultoria / Orçamento Personalizado -->
+    <section id="consultoria" class="consultancy">
+        <div class="container">
+            <div class="consultancy-box">
+                <div class="consultancy-info">
+                    <span class="eyebrow light">ATENDIMENTO PERSONALIZADO</span>
+                    <h2>Precisa de ajuda para escolher as medidas ou acabamentos?</h2>
+                    <p>Nossa equipe ajuda você a combinar cores, tecidos e proporções para cada ambiente. Envie os detalhes abaixo e receba atendimento direto pelo WhatsApp.</p>
+                    <ul class="consultancy-perks">
+                        <li><i class="fas fa-check"></i> Sugestão de composição para salas, quartos e escritórios</li>
+                        <li><i class="fas fa-check"></i> Opções de tecidos, tonalidades de madeira e acabamentos</li>
+                        <li><i class="fas fa-check"></i> Consulta rápida de prazos de entrega e montagem</li>
+                    </ul>
+                </div>
+
+                <form id="consultancyForm" class="consultancy-form">
+                    <h3>Solicitar Atendimento</h3>
+                    <input type="text" id="clientNameForm" placeholder="Seu nome" required>
+                    <select id="roomSelect" required>
+                        <option value="Sala de Estar">Ambiente: Sala de Estar</option>
+                        <option value="Sala de Jantar">Ambiente: Sala de Jantar</option>
+                        <option value="Quarto / Closet">Ambiente: Quarto / Closet</option>
+                        <option value="Home Office">Ambiente: Home Office</option>
+                        <option value="Decoração Geral">Ambiente: Decoração Geral</option>
+                    </select>
+                    <textarea id="clientNotes" rows="3" placeholder="Conte o que você procura (ex: sofá 3 lugares, mesa 6 cadeiras, espelho...)" required></textarea>
+                    <button type="submit" class="btn btn-wood full-width">
+                        <i class="fab fa-whatsapp"></i> Enviar para Consultor no WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="belaus.jpg" alt="BELAUS Móveis e Decorações" class="footer-logo">
+                <p>BELAUS Móveis e Decorações: elegância, funcionalidade e acabamento impecável para valorizar cada ambiente.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#colecoes">Ambientes</a></li>
+                    <li><a href="#loja">Loja Online</a></li>
+                    <li><a href="#consultoria">Consultoria</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Showroom & Contato</h4>
+                <p><i class="fas fa-location-dot"></i> Av. Central, 1020 - Centro</p>
+                <p><i class="fas fa-phone"></i> (55) 99999-9999</p>
+                <p><i class="fas fa-clock"></i> Seg a Sex: 08h30 às 18h30 | Sáb: 08h30 às 12h30</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BELAUS Móveis e Decorações. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrinho Lateral -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Sacola BELAUS</h3>
+            <button id="closeCartBtn" class="close-cart" aria-label="Fechar sacola">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="cart-customer">
+                <input type="text" id="buyerName" placeholder="Seu nome completo" required>
+                <input type="text" id="buyerAddress" placeholder="Cidade / Endereço ou 'Retirar na loja'" required>
+                <select id="buyerPayment">
+                    <option value="PIX (com desconto à vista)">PIX (condição à vista)</option>
+                    <option value="Cartão de Crédito">Cartão de Crédito</option>
+                    <option value="Cartão de Débito">Cartão de Débito</option>
+                </select>
+            </div>
+            <div class="cart-total">
+                <span>Subtotal Estimado:</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button id="checkoutBtn" class="btn btn-whatsapp full-width">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Notificação Toast -->
+    <div id="toast" class="toast">Peça adicionada à sacola!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
